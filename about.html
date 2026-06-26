@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Growth Business Hub - About Us.">
+    <title>About Us | Growth Business Hub</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: 'var(--color-primary)',
+                        secondary: 'var(--color-secondary)',
+                        background: 'var(--color-background)',
+                        surface: 'var(--color-surface)',
+                        textMain: 'var(--color-text-main)',
+                        textMuted: 'var(--color-text-muted)',
+                        accent: 'var(--color-accent)',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="bg-background text-textMain font-sans transition-colors duration-500 overflow-x-hidden">
+
+    <!-- Header & Navigation -->
+    <header class="fixed w-full top-0 z-50 bg-background/80 backdrop-blur-md border-b border-surface/50 transition-colors duration-500">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-heading font-bold text-primary flex items-center gap-2">
+                <i class="ph ph-trend-up text-3xl"></i> GrowthHub
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 font-medium">
+                <a href="services.html" class="hover:text-primary transition-colors">Services</a>
+                <a href="portfolio.html" class="hover:text-primary transition-colors">Portfolio</a>
+                <a href="about.html" class="text-primary transition-colors">About</a>
+                <button id="theme-toggle" aria-label="Toggle Dark Mode" class="p-2 rounded-full bg-surface hover:bg-primary hover:text-white transition-all">
+                    <i class="ph ph-moon text-xl dark:hidden"></i>
+                    <i class="ph ph-sun text-xl hidden dark:block"></i>
+                </button>
+                <a href="index.html#contact" class="px-6 py-2 bg-primary text-white rounded-full font-semibold hover:shadow-lg hover:-translate-y-0.5 transition-all">Let's Talk</a>
+            </nav>
+
+            <div class="md:hidden flex items-center gap-4">
+                <button id="mobile-theme-toggle" aria-label="Toggle Dark Mode" class="p-2 rounded-full bg-surface">
+                    <i class="ph ph-moon text-xl dark:hidden"></i>
+                    <i class="ph ph-sun text-xl hidden dark:block"></i>
+                </button>
+                <button id="menu-toggle" aria-label="Open Menu" class="text-2xl">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Full-screen Overlay Menu -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-background transform translate-x-full transition-transform duration-500 ease-in-out flex flex-col justify-center items-center">
+        <button id="close-menu" class="absolute top-6 right-6 text-3xl p-2">
+            <i class="ph ph-x"></i>
+        </button>
+        <nav class="flex flex-col gap-8 text-3xl font-heading font-bold text-center">
+            <a href="services.html" class="mobile-link hover:text-primary transition-colors">Services</a>
+            <a href="portfolio.html" class="mobile-link hover:text-primary transition-colors">Portfolio</a>
+            <a href="about.html" class="mobile-link text-primary transition-colors">About</a>
+            <a href="index.html#contact" class="mobile-link text-primary">Let's Talk</a>
+        </nav>
+    </div>
+
+    <main class="pt-32 pb-24">
+        <!-- Page Header -->
+        <section class="container mx-auto px-6 mb-20 animate-on-scroll">
+            <div class="text-center max-w-3xl mx-auto">
+                <div class="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary font-semibold text-sm border border-primary/20 mb-6">
+                    Who We Are
+                </div>
+                <h1 class="text-5xl md:text-6xl font-heading font-extrabold mb-6 leading-tight">
+                    Driven by <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">Innovation & Excellence.</span>
+                </h1>
+                <p class="text-xl text-textMuted">
+                    We are a collective of designers, engineers, and strategists passionate about building digital products that matter.
+                </p>
+            </div>
+        </section>
+
+        <!-- Our Story Section -->
+        <section class="container mx-auto px-6 mb-24">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="animate-on-scroll">
+                    <div class="relative w-full aspect-square rounded-3xl overflow-hidden shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Our Team" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-primary/10 mix-blend-overlay"></div>
+                    </div>
+                </div>
+                <div class="animate-on-scroll delay-100">
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold mb-6">Our Story</h2>
+                    <p class="text-textMuted mb-6 text-lg leading-relaxed">
+                        Founded in 2026, GrowthHub started with a simple mission: to bridge the gap between stunning design and robust engineering. We realized that beautiful websites often lacked performance, and performant systems often compromised on user experience.
+                    </p>
+                    <p class="text-textMuted mb-8 text-lg leading-relaxed">
+                        Today, we are a global agency partnering with ambitious brands to scale their digital footprint. We don't just write code or push pixels—we solve complex business problems through strategic digital execution.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-8 pt-6 border-t border-surface/50">
+                        <div>
+                            <div class="text-4xl font-heading font-bold text-primary mb-2">150+</div>
+                            <div class="text-sm font-semibold text-textMuted uppercase tracking-wider">Projects Delivered</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-heading font-bold text-secondary mb-2">98%</div>
+                            <div class="text-sm font-semibold text-textMuted uppercase tracking-wider">Client Retention</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Core Values -->
+        <section class="container mx-auto px-6 mb-24 bg-surface/30 rounded-3xl p-12 animate-on-scroll">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold mb-4">Our Core Values</h2>
+                <p class="text-textMuted">The principles that guide our work and our relationships.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-primary/10 rounded-2xl flex items-center justify-center text-primary text-3xl mb-6">
+                        <i class="ph ph-target"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Impact Driven</h3>
+                    <p class="text-textMuted text-sm">We focus on measurable results and ROI, not just vanity metrics.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-secondary/10 rounded-2xl flex items-center justify-center text-secondary text-3xl mb-6">
+                        <i class="ph ph-lightbulb"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Continuous Innovation</h3>
+                    <p class="text-textMuted text-sm">We stay ahead of the curve, constantly exploring new technologies.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-accent/10 rounded-2xl flex items-center justify-center text-accent text-3xl mb-6">
+                        <i class="ph ph-handshake"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Radical Transparency</h3>
+                    <p class="text-textMuted text-sm">Honest communication and clear expectations in every partnership.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Local SEO Optimized Footer -->
+    <footer class="bg-surface/50 border-t border-surface pt-20 pb-10" id="contact">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand Info -->
+                <div class="lg:col-span-1" itemscope itemtype="https://schema.org/LocalBusiness">
+                    <a href="index.html" class="text-2xl font-heading font-bold text-primary flex items-center gap-2 mb-6">
+                        <i class="ph ph-trend-up text-3xl"></i> <span itemprop="name">GrowthHub</span>
+                    </a>
+                    <p class="text-textMuted mb-6" itemprop="description">Premium digital solutions for scaling businesses. We blend design, engineering, and strategy.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="p-2 bg-surface rounded-full hover:bg-primary hover:text-white transition-colors" aria-label="Twitter"><i class="ph ph-twitter-logo text-xl"></i></a>
+                        <a href="#" class="p-2 bg-surface rounded-full hover:bg-primary hover:text-white transition-colors" aria-label="LinkedIn"><i class="ph ph-linkedin-logo text-xl"></i></a>
+                        <a href="#" class="p-2 bg-surface rounded-full hover:bg-primary hover:text-white transition-colors" aria-label="Instagram"><i class="ph ph-instagram-logo text-xl"></i></a>
+                    </div>
+                </div>
+
+                <!-- Contact & Schema Data -->
+                <div class="lg:col-span-1">
+                    <h4 class="text-lg font-bold font-heading mb-6">Contact Us</h4>
+                    <div itemscope itemtype="https://schema.org/LocalBusiness" class="space-y-4 text-textMuted">
+                        <meta itemprop="name" content="GrowthHub Inc.">
+                        <meta itemprop="image" content="https://example.com/logo.png">
+                        <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress" class="flex gap-3">
+                            <i class="ph ph-map-pin text-xl text-primary shrink-0"></i>
+                            <span itemprop="streetAddress">Tech Park Plaza, Level 4<br>
+                            <span itemprop="addressLocality">Mumbai</span>, <span itemprop="addressRegion">MH</span> <span itemprop="postalCode">400001</span><br>
+                            <span itemprop="addressCountry">India</span></span>
+                        </div>
+                        <div class="flex gap-3 items-center">
+                            <i class="ph ph-phone text-xl text-primary shrink-0"></i>
+                            <a href="tel:+919876543210" itemprop="telephone" class="hover:text-primary transition-colors">+91 98765 43210</a>
+                        </div>
+                        <div class="flex gap-3 items-center">
+                            <i class="ph ph-envelope text-xl text-primary shrink-0"></i>
+                            <a href="mailto:hello@growthhub.com" itemprop="email" class="hover:text-primary transition-colors">hello@growthhub.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Links -->
+                <div>
+                    <h4 class="text-lg font-bold font-heading mb-6">Company</h4>
+                    <ul class="space-y-3 text-textMuted">
+                        <li><a href="about.html" class="hover:text-primary transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Blog</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Operating Hours -->
+                <div itemscope itemtype="https://schema.org/LocalBusiness">
+                    <h4 class="text-lg font-bold font-heading mb-6">Business Hours</h4>
+                    <ul class="space-y-3 text-textMuted">
+                        <li class="flex justify-between border-b border-surface/50 pb-2">
+                            <span>Mon - Fri:</span>
+                            <time itemprop="openingHours" content="Mo-Fr 09:00-18:00">9:00 AM - 6:00 PM</time>
+                        </li>
+                        <li class="flex justify-between border-b border-surface/50 pb-2">
+                            <span>Saturday:</span>
+                            <time itemprop="openingHours" content="Sa 10:00-14:00">10:00 AM - 2:00 PM</time>
+                        </li>
+                        <li class="flex justify-between text-primary font-medium pt-2">
+                            <span>Sunday:</span>
+                            <span>Closed</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="text-center text-sm text-textMuted pt-8 border-t border-surface">
+                &copy; 2026 GrowthHub Inc. All rights reserved. Premium ₹25K Tier Demo.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./js/main.js"></script>
+</body>
+</html>

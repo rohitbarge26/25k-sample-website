@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Growth Business Hub - Accelerating your digital growth.">
+    <title>Growth Business Hub | Premium Digital Solutions</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: 'var(--color-primary)',
+                        secondary: 'var(--color-secondary)',
+                        background: 'var(--color-background)',
+                        surface: 'var(--color-surface)',
+                        textMain: 'var(--color-text-main)',
+                        textMuted: 'var(--color-text-muted)',
+                        accent: 'var(--color-accent)',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="bg-background text-textMain font-sans transition-colors duration-500 overflow-x-hidden">
+
+    <!-- Header & Navigation -->
+    <header class="fixed w-full top-0 z-50 bg-background/80 backdrop-blur-md border-b border-surface/50 transition-colors duration-500">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-heading font-bold text-primary flex items-center gap-2">
+                <i class="ph ph-trend-up text-3xl"></i> GrowthHub
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 font-medium">
+                <a href="services.html" class="hover:text-primary transition-colors">Services</a>
+                <a href="portfolio.html" class="hover:text-primary transition-colors">Portfolio</a>
+                <a href="about.html" class="hover:text-primary transition-colors">About</a>
+                <button id="theme-toggle" aria-label="Toggle Dark Mode" class="p-2 rounded-full bg-surface hover:bg-primary hover:text-white transition-all">
+                    <i class="ph ph-moon text-xl dark:hidden"></i>
+                    <i class="ph ph-sun text-xl hidden dark:block"></i>
+                </button>
+                <a href="#contact" class="px-6 py-2 bg-primary text-white rounded-full font-semibold hover:shadow-lg hover:-translate-y-0.5 transition-all">Let's Talk</a>
+            </nav>
+
+            <div class="md:hidden flex items-center gap-4">
+                <button id="mobile-theme-toggle" aria-label="Toggle Dark Mode" class="p-2 rounded-full bg-surface">
+                    <i class="ph ph-moon text-xl dark:hidden"></i>
+                    <i class="ph ph-sun text-xl hidden dark:block"></i>
+                </button>
+                <button id="menu-toggle" aria-label="Open Menu" class="text-2xl">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Full-screen Overlay Menu -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-background transform translate-x-full transition-transform duration-500 ease-in-out flex flex-col justify-center items-center">
+        <button id="close-menu" class="absolute top-6 right-6 text-3xl p-2">
+            <i class="ph ph-x"></i>
+        </button>
+        <nav class="flex flex-col gap-8 text-3xl font-heading font-bold text-center">
+            <a href="services.html" class="mobile-link hover:text-primary transition-colors">Services</a>
+            <a href="portfolio.html" class="mobile-link hover:text-primary transition-colors">Portfolio</a>
+            <a href="about.html" class="mobile-link hover:text-primary transition-colors">About</a>
+            <a href="#contact" class="mobile-link text-primary">Let's Talk</a>
+        </nav>
+    </div>
+
+    <main class="pt-24">
+        <!-- Hero Section (Asymmetrical Split Layout) -->
+        <section class="container mx-auto px-6 py-20 min-h-[80vh] flex items-center">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center w-full">
+                <div class="lg:col-span-7 space-y-8 animate-on-scroll relative z-10">
+                    <div class="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary font-semibold text-sm border border-primary/20">
+                        🚀 Accelerate Your Growth
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-heading font-extrabold leading-tight tracking-tight">
+                        Scale your business <br> with <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">precision.</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-textMuted max-w-xl">
+                        We build high-converting digital experiences that drive revenue and establish market dominance for premium brands.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                        <a href="#portfolio" class="px-8 py-4 bg-primary text-white rounded-full font-bold text-center hover:shadow-[0_0_20px_rgba(var(--color-primary-rgb),0.4)] hover:-translate-y-1 transition-all duration-300">
+                            View Our Work
+                        </a>
+                        <a href="#contact" class="px-8 py-4 bg-surface text-textMain rounded-full font-bold text-center border border-surface hover:border-primary transition-all duration-300 flex items-center justify-center gap-2">
+                            Book Strategy Call <i class="ph ph-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 relative animate-on-scroll delay-200">
+                    <!-- Asymmetrical Image Block -->
+                    <div class="relative w-full aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Business Strategy" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <div class="absolute bottom-8 left-8 text-white">
+                            <div class="text-3xl font-bold font-heading mb-1">+140%</div>
+                            <div class="text-sm opacity-80">Average Client Growth</div>
+                        </div>
+                    </div>
+                    <!-- Decorative Element -->
+                    <div class="absolute -z-10 top-1/2 -right-12 w-64 h-64 bg-accent/20 rounded-full blur-3xl translate-y-[-50%]"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio / Blog Grid Section -->
+        <section id="portfolio" class="py-24 bg-surface/30">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-16 animate-on-scroll">
+                    <h2 class="text-4xl md:text-5xl font-heading font-bold mb-4">Featured Insights</h2>
+                    <p class="text-textMuted text-lg">Explore our latest success stories and industry strategies.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <article class="bg-background rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group border border-surface hover:-translate-y-2 animate-on-scroll">
+                        <div class="relative h-64 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Data Analytics" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 bg-white/90 dark:bg-black/90 text-primary text-xs font-bold rounded-full backdrop-blur-sm">Case Study</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="text-xs text-textMuted mb-3 flex items-center gap-2">
+                                <i class="ph ph-calendar-blank"></i> Oct 12, 2026
+                            </div>
+                            <h3 class="text-xl font-bold font-heading mb-3 group-hover:text-primary transition-colors">Scaling FinTech Operations</h3>
+                            <p class="text-textMuted mb-4 line-clamp-2">How we automated core processes to handle a 300% surge in user growth over 6 months.</p>
+                            <a href="#" class="text-primary font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
+                                Read Full Story <i class="ph ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 (Staggered layout) -->
+                    <article class="bg-background rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group border border-surface hover:-translate-y-2 animate-on-scroll delay-100 lg:translate-y-8">
+                        <div class="relative h-64 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Team Collaboration" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 bg-white/90 dark:bg-black/90 text-accent text-xs font-bold rounded-full backdrop-blur-sm">Strategy</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="text-xs text-textMuted mb-3 flex items-center gap-2">
+                                <i class="ph ph-calendar-blank"></i> Nov 05, 2026
+                            </div>
+                            <h3 class="text-xl font-bold font-heading mb-3 group-hover:text-accent transition-colors">Building Remote Teams</h3>
+                            <p class="text-textMuted mb-4 line-clamp-2">A comprehensive guide to structuring engineering teams across different time zones efficiently.</p>
+                            <a href="#" class="text-accent font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
+                                Read Full Story <i class="ph ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="bg-background rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group border border-surface hover:-translate-y-2 animate-on-scroll delay-200">
+                        <div class="relative h-64 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Design Thinking" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute top-4 left-4">
+                                <span class="px-3 py-1 bg-white/90 dark:bg-black/90 text-secondary text-xs font-bold rounded-full backdrop-blur-sm">Design</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="text-xs text-textMuted mb-3 flex items-center gap-2">
+                                <i class="ph ph-calendar-blank"></i> Dec 01, 2026
+                            </div>
+                            <h3 class="text-xl font-bold font-heading mb-3 group-hover:text-secondary transition-colors">UX Driven Conversions</h3>
+                            <p class="text-textMuted mb-4 line-clamp-2">Redesigning a legacy platform to modern standards, resulting in a 40% bounce rate drop.</p>
+                            <a href="#" class="text-secondary font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
+                                Read Full Story <i class="ph ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Local SEO Optimized Footer -->
+    <footer class="bg-surface/50 border-t border-surface pt-20 pb-10" id="contact">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand Info -->
+                <div class="lg:col-span-1" itemscope itemtype="https://schema.org/LocalBusiness">
+                    <a href="#" class="text-2xl font-heading font-bold text-primary flex items-center gap-2 mb-6">
+                        <i class="ph ph-trend-up text-3xl"></i> <span itemprop="name">GrowthHub</span>
+                    </a>
+                    <p class="text-textMuted mb-6" itemprop="description">Premium digital solutions for scaling businesses. We blend design, engineering, and strategy.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="p-2 bg-surface rounded-full hover:bg-primary hover:text-white transition-colors" aria-label="Twitter"><i class="ph ph-twitter-logo text-xl"></i></a>
+                        <a href="#" class="p-2 bg-surface rounded-full hover:bg-primary hover:text-white transition-colors" aria-label="LinkedIn"><i class="ph ph-linkedin-logo text-xl"></i></a>
+                        <a href="#" class="p-2 bg-surface rounded-full hover:bg-primary hover:text-white transition-colors" aria-label="Instagram"><i class="ph ph-instagram-logo text-xl"></i></a>
+                    </div>
+                </div>
+
+                <!-- Contact & Schema Data -->
+                <div class="lg:col-span-1">
+                    <h4 class="text-lg font-bold font-heading mb-6">Contact Us</h4>
+                    <div itemscope itemtype="https://schema.org/LocalBusiness" class="space-y-4 text-textMuted">
+                        <meta itemprop="name" content="GrowthHub Inc.">
+                        <meta itemprop="image" content="https://example.com/logo.png">
+                        <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress" class="flex gap-3">
+                            <i class="ph ph-map-pin text-xl text-primary shrink-0"></i>
+                            <span itemprop="streetAddress">Tech Park Plaza, Level 4<br>
+                            <span itemprop="addressLocality">Mumbai</span>, <span itemprop="addressRegion">MH</span> <span itemprop="postalCode">400001</span><br>
+                            <span itemprop="addressCountry">India</span></span>
+                        </div>
+                        <div class="flex gap-3 items-center">
+                            <i class="ph ph-phone text-xl text-primary shrink-0"></i>
+                            <a href="tel:+919876543210" itemprop="telephone" class="hover:text-primary transition-colors">+91 98765 43210</a>
+                        </div>
+                        <div class="flex gap-3 items-center">
+                            <i class="ph ph-envelope text-xl text-primary shrink-0"></i>
+                            <a href="mailto:hello@growthhub.com" itemprop="email" class="hover:text-primary transition-colors">hello@growthhub.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Links -->
+                <div>
+                    <h4 class="text-lg font-bold font-heading mb-6">Company</h4>
+                    <ul class="space-y-3 text-textMuted">
+                        <li><a href="#" class="hover:text-primary transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Blog</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Operating Hours -->
+                <div itemscope itemtype="https://schema.org/LocalBusiness">
+                    <h4 class="text-lg font-bold font-heading mb-6">Business Hours</h4>
+                    <ul class="space-y-3 text-textMuted">
+                        <li class="flex justify-between border-b border-surface/50 pb-2">
+                            <span>Mon - Fri:</span>
+                            <time itemprop="openingHours" content="Mo-Fr 09:00-18:00">9:00 AM - 6:00 PM</time>
+                        </li>
+                        <li class="flex justify-between border-b border-surface/50 pb-2">
+                            <span>Saturday:</span>
+                            <time itemprop="openingHours" content="Sa 10:00-14:00">10:00 AM - 2:00 PM</time>
+                        </li>
+                        <li class="flex justify-between text-primary font-medium pt-2">
+                            <span>Sunday:</span>
+                            <span>Closed</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="text-center text-sm text-textMuted pt-8 border-t border-surface">
+                &copy; 2026 GrowthHub Inc. All rights reserved. Premium ₹25K Tier Demo.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./js/main.js"></script>
+</body>
+</html>
